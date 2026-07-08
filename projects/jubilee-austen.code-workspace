@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../../rogue-pickings"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "jubilee-austen"
+	}
+}
